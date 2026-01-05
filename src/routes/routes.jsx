@@ -12,6 +12,8 @@ import Doador from '../components/Doador/Doador.jsx';
 
 export default function AppRoutes() {
     return (<Routes>
+      {/* A página não possui uma estrutra de layout definida.
+Criar primeira página e menu global com links para as rotas. */}
       <Route path="/" element={ <h1>APP BOA AÇÃO</h1> } />
       <Route path="/login" element={ <Login/> } />
       <Route path="/cadastro" element={ <CadastroDeUsuario/> } />
